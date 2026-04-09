@@ -59,6 +59,12 @@ public void LoginCheck()
 {
 	log.info("Amazon ");
 }
+@Test
+public void URLCheck()
+{
+	log.info("Amazon ");
+}
+
 @AfterMethod
 public void AllScreenshot() throws IOException
 {
